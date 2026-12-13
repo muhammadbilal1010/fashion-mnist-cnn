@@ -14,9 +14,9 @@ Fashion-MNIST dataset (loaded with `tensorflow.keras.datasets.fashion_mnist`): 6
 
 ## Approach
 
-- Train/test split (80/20) with a fixed random seed, so results are reproducible.
-- Feature scaling (`StandardScaler`) for linear models and neural networks, which need it; tree-based models (Random Forest, XGBoost) use the original features.
-- All models are evaluated on the same held-out test set for a fair comparison.
+- Official Fashion-MNIST split: 60,000 training and 10,000 test images; 10% of the training set is held out for validation during training.
+- Pixel values are scaled to the 0-1 range and reshaped to 28x28x1 for the CNN.
+- The model is evaluated once on the held-out test set; see `results.md` for a real run.
 
 ## How to run
 
@@ -27,7 +27,7 @@ python main.py
 
 ## Results
 
-Run `python main.py` to generate the results. If a `results.md` file is present in this repository, it contains the real output from an actual run of `main.py`.
+See [`results.md`](results.md) for the real output from an actual run on 2026-12-13. Run `python main.py` to reproduce it; numbers may vary slightly with library versions.
 
 ## Project structure
 
